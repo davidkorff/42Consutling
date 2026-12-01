@@ -957,3 +957,10 @@ body {
     opacity: 1;
     transform: translateY(0);
 }
+
+.nav-logo-img {
+    height: 36px;
+    width: auto;
+    vertical-align: middle;
+    margin-right: 8px;
+}
