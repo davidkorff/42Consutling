@@ -4,8 +4,8 @@
 
 :root{
   color-scheme:light;
-  --yellow:#f7d83c; --yellow-tint:#fef6cd; --ochre:#dc961c;
-  --green:#5fbc63; --blue:#2d6bff; --blue-ink:#1a4fc2;
+  --yellow:#f7d83c; --ochre:#dc961c;
+  --green:#5fbc63; --blue-ink:#1a4fc2;
   --ink:#0f172a; --ink-2:#475569; --paper:#faf7f2; --line:#e2e8f0; --field:#7d8797;
   --gutter:max(5vw,18px);
   --display:"Plus Jakarta Sans",system-ui,sans-serif;
@@ -28,8 +28,6 @@ img,svg{display:block;max-width:100%}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border:0;border-radius:12px;background:var(--ink);color:#fff;font:600 1rem/1.2 "DM Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .15s}
 .btn:hover{background:#28344d}
-.btn.blue{background:var(--blue)}
-.btn.blue:hover{background:#1f56d6}
 .btn:disabled{background:#64748b;cursor:not-allowed}
 .quiet{font-weight:600;color:var(--ink)}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
@@ -49,31 +47,30 @@ img,svg{display:block;max-width:100%}
 .hero h1{max-width:15ch;font-size:clamp(2.6rem,7.1vw,6.3rem);line-height:.98;letter-spacing:-.045em}
 .hero .wrap{position:relative}
 .hero-body{padding-block:clamp(28px,4.5vw,64px) calc(5vw + 44px)}
-.hero-row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:end;margin-top:clamp(24px,3vw,42px)}
+.hero-row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center;margin-top:clamp(24px,3vw,42px)}
 .hero-row .lead{margin-bottom:28px;max-width:34em}
+.map{width:100%;height:auto}
+.map text{fill:var(--ink);font:700 24px var(--display);letter-spacing:-.02em;text-anchor:middle}
+.map .ims{fill:#fff;font-size:56px;font-weight:800}
 .face{width:100%;height:auto;overflow:visible}
 
 /* Clients */
 .clients{padding-block:clamp(28px,4vw,52px) clamp(40px,5vw,72px)}
-.clients h2{font:500 1rem/1.4 "DM Sans",system-ui,sans-serif;letter-spacing:0;color:var(--ink-2)}
-.clients ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px clamp(24px,4vw,60px);align-items:center;margin:22px 0 0;padding:0;list-style:none}
-.clients img{width:100%;height:62px;object-fit:contain;filter:grayscale(1) contrast(1.1)}
+.clients .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:44px clamp(32px,5vw,80px)}
+.clients h2{font-size:1.3rem;letter-spacing:-.015em;line-height:1.25}
+.clients ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px clamp(24px,3.4vw,48px);align-items:center;margin:0;padding:0;list-style:none}
+.clients li{font:700 1.1rem/1.2 var(--display);letter-spacing:-.015em;color:#2b2b2b;text-align:center}
+.clients img{width:100%;height:56px;object-fit:contain;filter:grayscale(1) contrast(1.1)}
 
-/* What we build beside what Poh does */
-.work{padding-top:clamp(32px,4vw,56px)}
-.work .intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 60px;align-items:end;margin-bottom:44px}
-.work .intro p{color:var(--ink-2)}
-table{width:100%;border-collapse:separate;border-spacing:0;text-align:left}
-th,td{padding:26px 28px;vertical-align:top;border-top:1px solid var(--line)}
-thead th,thead td{border:0;padding-block:20px;font:800 1.15rem/1.2 var(--display);letter-spacing:-.015em;vertical-align:middle}
-tbody th{width:22%;padding-left:0;font:700 1.15rem/1.35 var(--display);letter-spacing:-.015em}
-tbody td{width:39%}
-tbody td:nth-child(3){background:var(--yellow-tint);border-color:#f0dd8a}
-thead th:nth-child(3){background:var(--yellow);border-radius:18px 18px 0 0}
-tbody tr:last-child td:nth-child(3){border-radius:0 0 18px 18px}
-.who{display:flex;align-items:center;gap:10px}
-.who svg{width:32px;height:30px}
-td a{display:inline-block;margin-top:8px;font-weight:600}
+/* Services */
+.services{padding-top:clamp(32px,4vw,56px)}
+.services h2{max-width:14em;margin-bottom:clamp(32px,4vw,52px)}
+.group{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:26px clamp(32px,5vw,80px);padding-block:clamp(32px,4vw,52px);border-top:3px solid var(--ink)}
+.group:last-child{padding-bottom:0}
+.group h3{font-size:clamp(1.7rem,2.8vw,2.4rem);letter-spacing:-.03em;line-height:1.1}
+.what p{margin-top:12px;max-width:22em;color:var(--ink-2)}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,4vw,56px)}
+h4{margin:0 0 8px;font:700 1.2rem/1.3 var(--display);letter-spacing:-.015em}
 
 /* About */
 .about{background:var(--ink);color:#e6ebf3}
@@ -82,27 +79,11 @@ td a{display:inline-block;margin-top:8px;font-weight:600}
 .about h3{color:var(--yellow);margin-bottom:8px}
 .about .facts div+div{margin-top:34px}
 
-/* Poh */
-.poh{background:var(--paper)}
-.poh .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(40px,6vw,88px);align-items:center}
-.poh h2{margin:22px 0 18px}
-.poh .lead{color:var(--ink-2);margin-bottom:28px}
-.poh .more{margin-top:30px;color:var(--ink-2)}
-.poh .more a{font-weight:600}
-.demo{margin:0}
-.demo figcaption{margin-top:14px;font-size:.88rem;color:var(--ink-2)}
-.app{overflow:hidden;border:1px solid #e5e7eb;border-radius:18px;background:#fff;font-size:.95rem;line-height:1.5;box-shadow:0 2px 6px rgba(15,23,42,.06),0 24px 60px rgba(15,23,42,.14)}
-.app .bar{display:flex;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid #e5e7eb;font-weight:600}
-.app .bar svg{width:28px;height:27px}
-.chat{display:flex;flex-direction:column;align-items:flex-start;gap:13px;padding:20px}
-.ask{align-self:flex-end;max-width:88%;padding:11px 16px;border-radius:14px;background:#2563eb;color:#fff}
-.step{position:relative;padding-left:36px;color:var(--ink-2)}
-.step::before{content:"";position:absolute;left:0;top:.55em;width:24px;height:6px;border-radius:3px;background:var(--green)}
-.step b{font-weight:600;color:var(--ink)}
-.card{width:100%;padding:16px 18px;border:1px solid #f5dd7c;border-radius:14px;background:#fffbe8}
-.card span{display:inline-block;margin:12px 8px 0 0;padding:7px 14px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;font-weight:600}
-.card span:first-of-type{border-color:#047857;background:#047857;color:#fff}
-.answer{padding:13px 16px;border-radius:14px;background:#f1f3f6}
+/* Poh: one short strip. askpoh.com does the selling. */
+.poh{padding-block:clamp(30px,3.6vw,46px);background:var(--paper)}
+.poh .wrap{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:16px 28px;align-items:center}
+.poh h2{font-size:1.35rem;letter-spacing:-.015em}
+.poh p{margin-top:4px;max-width:44em;color:var(--ink-2)}
 
 /* Contact */
 .contact{background:var(--yellow)}
@@ -152,22 +133,20 @@ footer .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 @media(max-width:900px){
-  .hero-row,.work .intro,.about .wrap,.poh .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
-  .clients ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hero-row,.group,.clients .wrap,.about .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+  .clients .wrap{gap:22px}
+  .clients #past-h{margin-top:22px}
   footer .cols{grid-template-columns:repeat(3,minmax(0,1fr))}
   footer .cols>:first-child{grid-column:1/-1}
 }
 @media(max-width:720px){
   .top nav .wide{display:none}
-  table,tbody,tr,tbody th,tbody td{display:block}
-  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-  tbody tr{padding-block:28px;border-top:1px solid var(--line)}
-  tbody th,tbody td{width:auto;padding:0;border:0}
-  tbody th{font-size:1.35rem;margin-bottom:12px}
-  tbody td::before{content:attr(data-who);display:block;margin-bottom:3px;font-weight:700}
-  tbody td:nth-child(3),tbody tr:last-child td:nth-child(3){margin-top:16px;padding:16px 18px;border-radius:14px}
+  .poh .wrap{grid-template-columns:72px minmax(0,1fr)}
+  .poh .quiet{grid-column:2}
 }
 @media(max-width:520px){
+  .clients ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .items{grid-template-columns:minmax(0,1fr);gap:26px}
   form .half{grid-column:1/-1}
   footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
 }

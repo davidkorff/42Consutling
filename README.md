@@ -15,7 +15,7 @@ Static site for 42 Consulting LLC, served by GitHub Pages from the root of `main
 
 ## Relationship to askpoh.com
 
-The site shares its mark, colors and typefaces with [askpoh.com](https://askpoh.com). That site's source is `landing/` in the Deep Thought repository. The "Poh does" column and the Poh section restate claims from `landing/src/content/features.ts`, and link to these pages: `/`, `/email`, `/broker-portal`, `/workbench`, `/company-apis`, `/data`, `/automations`, `/underwriters`, `/leadership`, `/it`, `/ims`, `/security`, `/contact` and `/app`. Update this site when one of them moves or a claim changes.
+This site sells the consulting work. Poh gets one short strip and a footer link here, and askpoh.com covers the product. The two share a mark, colors and typefaces. The source of askpoh.com is `landing/` in the Deep Thought repository.
 
 ## Contact form
 
@@ -26,4 +26,4 @@ Turnstile only accepts the production hostname, so the form cannot be verified f
 ## Editing
 
 - After a change to `styles.css` or `script.js`, change the `?v=` value in every page that loads it, so browsers fetch the new file.
-- To add a client, put the logo in `assets/images/clients/` and add an `<li>` to the list in the `#clients` section. The list is laid out for six.
+- To add a client, put the logo in `assets/images/clients/` and add an `<li>` to the "Who we work with" list in `#clients`. When the work ends, move the `<li>` to "We've also worked with". Great Southern Agency and Distinguished Programs are set as text because we have no logo file for them.
