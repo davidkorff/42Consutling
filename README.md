@@ -26,4 +26,4 @@ Turnstile only accepts the production hostname, so the form cannot be verified f
 ## Editing
 
 - After a change to `styles.css` or `script.js`, change the `?v=` value in every page that loads it, so browsers fetch the new file.
-- To add a client, put the logo in `assets/images/clients/` and add an `<li>` to the "Who we work with" list in `#clients`. When the work ends, move the `<li>` to "We've also worked with". Great Southern Agency and Distinguished Programs are set as text because we have no logo file for them.
+- To add a client, put the logo in `assets/images/clients/` and add an `<li>` to the list in `#clients`. The list is laid out for ten, with clients we no longer work with at the end. Great Southern Agency and Distinguished Programs are set as text because we have no logo file for them.
