@@ -1,183 +1,29 @@
-# 42 Consulting LLC Website
+# 42consultingllc.com
 
-A modern, professional website for 42 Consulting LLC - Technology Solutions for MGAs and Carriers.
+Static site for 42 Consulting LLC, served by GitHub Pages from the root of `main`. There is no build step: a push to `main` is a deploy.
 
-## Overview
+| File | What it is |
+| --- | --- |
+| `index.html` | The whole home page |
+| `privacy.html`, `terms.html` | Legal pages |
+| `thank-you.html` | Where the contact form lands after a send |
+| `styles.css` | All styles, colors at the top |
+| `script.js` | Contact form verification |
+| `assets/fonts/` | Plus Jakarta Sans and DM Sans, self-hosted |
+| `assets/images/clients/` | Client logos |
+| `assets/images/og.png` | Link preview image |
 
-This website showcases 42 Consulting's services, capabilities, and expertise in insurance technology. Built with clean HTML, CSS, and JavaScript for optimal performance and ease of customization.
+## Relationship to askpoh.com
 
-## File Structure
+The site shares its mark, colors and typefaces with [askpoh.com](https://askpoh.com). That site's source is `landing/` in the Deep Thought repository. The "Poh does" column and the Poh section restate claims from `landing/src/content/features.ts`, and link to these pages: `/`, `/email`, `/broker-portal`, `/workbench`, `/company-apis`, `/data`, `/automations`, `/underwriters`, `/leadership`, `/it`, `/ims`, `/security`, `/contact` and `/app`. Update this site when one of them moves or a claim changes.
 
-```
-42consultingllc_com/
-├── index.html          # Main HTML file
-├── styles.css          # All styling and responsive design
-├── script.js           # Interactive functionality
-├── assets/
-│   └── images/
-│       ├── clients/    # Client logo images
-│       └── logos/      # Company logos and branding
-└── README.md
-```
+## Contact form
 
-## Features
+The form posts to `https://42ims.com/api/public/contact`. Keep the hidden `source` field set to `42consultingllc.com` and the field names `name`, `email`, `company`, `message` and `_honey`: the server depends on them. It checks the Cloudflare Turnstile token, sends the inquiry to `contact@42consultingllc.com` and redirects to `thank-you.html?requestId=...`. See [SETUP.md](SETUP.md).
 
-### Modern Design
-- Clean, professional layout with gradient hero section
-- Smooth animations and transitions
-- Fully responsive (mobile, tablet, desktop)
-- Modern color scheme optimized for professional services
+Turnstile only accepts the production hostname, so the form cannot be verified from `localhost`.
 
-### Sections
-1. **Hero** - Eye-catching introduction with call-to-action buttons
-2. **About** - Company overview with stat cards
-3. **What We Deliver** - Key deliverables in an easy-to-scan grid
-4. **Services** - Detailed breakdown of all 7 core services
-5. **Capabilities** - Highlight of Build, Integrate, Optimize approach
-6. **Clients** - Logo showcase for client partnerships
-7. **Contact** - Contact form and business information
-8. **Footer** - Navigation and company details
+## Editing
 
-### Interactive Features
-- Smooth scrolling navigation
-- Mobile-responsive hamburger menu
-- Scroll-triggered animations
-- Parallax effects
-- Form validation and submission
-- Active section highlighting in nav
-
-## Customization Guide
-
-### Adding Client Logos
-
-1. Place logo images in `assets/images/clients/`
-2. Update the client section in `index.html` (around line 390):
-
-```html
-<!-- Replace the placeholder divs with actual logo images -->
-<div class="clients-grid">
-    <img src="assets/images/clients/client1.png" alt="Client 1" class="client-logo">
-    <img src="assets/images/clients/client2.png" alt="Client 2" class="client-logo">
-    <!-- Add more as needed -->
-</div>
-```
-
-3. Add this CSS to `styles.css` for proper logo styling:
-
-```css
-.client-logo {
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-    filter: grayscale(100%);
-    opacity: 0.6;
-    transition: all 0.3s ease;
-}
-
-.client-logo:hover {
-    filter: grayscale(0%);
-    opacity: 1;
-}
-```
-
-### Updating Contact Information
-
-Edit the contact section in `index.html` (around line 400):
-- Update email address
-- Add phone number
-- Add physical address if desired
-
-### Changing Colors
-
-Edit the CSS variables in `styles.css` (lines 10-20):
-
-```css
-:root {
-    --primary: #2563eb;        /* Main brand color */
-    --primary-dark: #1e40af;   /* Darker shade */
-    --accent: #06b6d4;         /* Accent color */
-    /* ... other colors */
-}
-```
-
-### Contact Form
-
-The static site posts to the first-party Deep Thought intake endpoint at
-`https://42ims.com/api/public/contact`. The endpoint validates and rate-limits
-the inquiry, sends it to `contact@42consultingllc.com`, and redirects to the
-local thank-you page only after the production email provider accepts it.
-- **Web3Forms** (web3forms.com) - Free, simple setup
-- **Getform** (getform.io) - Free tier with 50 submissions/month
-
-### Adding Analytics
-
-Add your analytics tracking code before the closing `</body>` tag in `index.html`.
-
-For Google Analytics:
-```html
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'GA_MEASUREMENT_ID');
-</script>
-```
-
-## Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers (iOS Safari, Chrome Android)
-
-## Performance
-
-- Minimal dependencies (no frameworks required)
-- Optimized images recommended (WebP format when possible)
-- Lazy loading can be added for images
-- CSS and JS are minification-ready
-
-## Deployment
-
-### Quick Deploy Options
-
-1. **GitHub Pages** - Push to a GitHub repo and enable GitHub Pages
-2. **Netlify** - Drag and drop the folder to Netlify
-3. **Vercel** - Connect your Git repo or use Vercel CLI
-4. **Traditional Hosting** - Upload files via FTP to any web host
-
-### Pre-Deployment Checklist
-
-- [ ] Add client logos to assets folder
-- [ ] Update contact email in form (line 340 of index.html)
-- [ ] Update thank-you page redirect URL (line 343 of index.html)
-- [ ] Update contact email in contact section (line 325 of index.html)
-- [ ] Test form submission and verify email
-- [ ] Add analytics tracking code
-- [ ] Test on mobile devices
-- [ ] Optimize images (compress, convert to WebP)
-- [ ] Update meta tags for SEO
-- [ ] Add favicon
-
-## SEO Optimization
-
-Update meta tags in `index.html` `<head>` section:
-
-```html
-<meta name="description" content="Your custom description">
-<meta property="og:title" content="42 Consulting LLC">
-<meta property="og:description" content="Your description">
-<meta property="og:image" content="URL to preview image">
-<meta name="twitter:card" content="summary_large_image">
-```
-
-## Support
-
-For questions or issues with this website, contact your development team or refer to the inline code comments.
-
-## License
-
-© 2025 42 Consulting LLC. All rights reserved.
+- After a change to `styles.css` or `script.js`, change the `?v=` value in every page that loads it, so browsers fetch the new file.
+- To add a client, put the logo in `assets/images/clients/` and add an `<li>` to the list in the `#clients` section. The list is laid out for six.

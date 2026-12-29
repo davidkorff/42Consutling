@@ -51,25 +51,12 @@ The submit button stays disabled until verification succeeds; visitors can email
 
 1. Place client logo images in `assets/images/clients/`
 2. Open [index.html](index.html)
-3. Find the "Clients" section (around line 280)
-4. Replace the placeholder divs with actual images:
+3. Add an `<li>` to the list in the `#clients` section:
    ```html
-   <div class="clients-grid">
-       <img src="assets/images/clients/client1.png" alt="Client Name" style="width:100%; height:auto; object-fit:contain;">
-       <img src="assets/images/clients/client2.png" alt="Client Name" style="width:100%; height:auto; object-fit:contain;">
-       <!-- Add more -->
-   </div>
+   <li><img src="assets/images/clients/client.svg" alt="Client Name"></li>
    ```
 
 ## Step 6: Optional Enhancements
-
-### Add a Favicon
-1. Create or download a favicon.ico file
-2. Place it in the root folder
-3. Add to [index.html](index.html) `<head>` section:
-   ```html
-   <link rel="icon" type="image/x-icon" href="favicon.ico">
-   ```
 
 ### Add Google Analytics
 1. Get your Google Analytics tracking ID
@@ -95,7 +82,7 @@ The submit button stays disabled until verification succeeds; visitors can email
 
 - [ ] Website loads correctly on desktop
 - [ ] Website loads correctly on mobile
-- [ ] Navigation menu works (including mobile hamburger menu)
+- [ ] Navigation links work
 - [ ] All anchor links scroll smoothly to sections
 - [ ] Contact form submits successfully
 - [ ] The thank-you page displays a confirmation reference

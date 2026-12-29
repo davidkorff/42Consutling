@@ -1,431 +1,239 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="42 Consulting LLC - Technology + Consulting for MGAs, Carriers, and Brokers. Specializing in Vertafore IMS integrations, policy admin, and insurance technology optimization.">
-    <title>42 Consulting LLC | Insurance Technology Solutions</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>42 Consulting | IMS consulting and software for MGAs</title>
+  <meta name="description" content="42 Consulting builds portals, raters, integrations and reporting on Vertafore IMS for MGAs, carriers and brokers, and offers Poh, AI software that works inside IMS.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=20261229">
+  <link rel="canonical" href="https://42consultingllc.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://42consultingllc.com/">
+  <meta property="og:title" content="42 Consulting | IMS consulting and software for MGAs">
+  <meta property="og:description" content="42 Consulting builds portals, raters, integrations and reporting on Vertafore IMS for MGAs, carriers and brokers, and offers Poh, AI software that works inside IMS.">
+  <meta property="og:image" content="https://42consultingllc.com/assets/images/og.png">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <div class="nav-content">
-                <a href="#home" class="logo">42 Consulting</a>
-                <div class="nav-menu" id="navMenu">
-                    <a href="#about" class="nav-link">About</a>
-                    <a href="#services" class="nav-link">Services</a>
-                    <a href="#capabilities" class="nav-link">Capabilities</a>
-                    <a href="#clients" class="nav-link">Clients</a>
-                    <a href="#contact" class="nav-link cta-button">Get in Touch</a>
-                </div>
-                <button class="mobile-menu-toggle" id="mobileMenuToggle">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="screen hero" id="home">
+    <header class="top wrap">
+      <a class="brand" href="#home"><svg viewBox="56 30 226 214" aria-hidden="true"><path fill="#dc961c" stroke="#dc961c" stroke-width="34" stroke-linejoin="round" d="M240 58l18 14-2 112-20 8z"/><path fill="#0f172a" stroke="#0f172a" stroke-width="34" stroke-linejoin="round" d="M80 84l160-26-4 132-114 16z"/><path stroke="#5fbc63" stroke-width="14" stroke-linecap="round" d="M120 188l76-6"/><circle cx="219" cy="177" r="15" fill="#449de2"/></svg>42 Consulting</a>
+      <nav aria-label="Main">
+        <a class="wide" href="#services">Services</a>
+        <a class="wide" href="#clients">Clients</a>
+        <a href="#poh">Poh</a>
+        <a class="btn" href="#contact">Contact us</a>
+      </nav>
+    </header>
+    <div class="wrap hero-body">
+      <h1>We make IMS work the way your MGA does.</h1>
+      <div class="hero-row">
+        <div>
+          <p class="lead">42 Consulting builds the portals, raters, integrations and reports around your policy system. Poh, our AI software, does the desk work inside it.</p>
+          <div class="actions">
+            <a class="btn" href="#contact">Talk to us</a>
+            <a class="quiet" href="#poh">Meet Poh</a>
+          </div>
         </div>
-    </nav>
+        <svg class="face" viewBox="115 163 115 30" aria-hidden="true">
+          <path stroke="#3d9a46" stroke-width="10" stroke-linecap="round" d="M122 187.5l72-5"/>
+          <path stroke="#5fbc63" stroke-width="7" stroke-linecap="round" d="M122.5 186.6l71-5"/>
+          <g class="eye"><circle cx="217" cy="177" r="11.5" fill="#2a78be"/><circle cx="217" cy="176.4" r="10.5" fill="#449de2"/><circle cx="213.6" cy="173" r="2.8" fill="#fff" opacity=".9"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-background"></div>
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    <span class="hero-title-main">Technology + Consulting</span>
-                    <span class="hero-title-sub">for MGAs, Carriers, and Brokers</span>
-                </h1>
-                <p class="hero-description">
-                    We help insurance organizations move faster and operate smarter. Specializing in the design, integration, and optimization of systems across Property & Casualty, Excess & Surplus, and Accident & Health lines.
-                </p>
-                <div class="hero-cta">
-                    <a href="#contact" class="btn btn-primary">Start a Conversation</a>
-                    <a href="#services" class="btn btn-secondary">Explore Services</a>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <span>Scroll to explore</span>
-            <div class="scroll-arrow"></div>
-        </div>
+  <main id="main">
+    <section class="clients" id="clients" aria-labelledby="clients-h">
+      <div class="wrap">
+        <h2 id="clients-h">Our consulting clients</h2>
+        <ul>
+          <li><img src="assets/images/clients/beyond-risk-logo.webp" alt="Beyond Risk"></li>
+          <li><img src="assets/images/clients/ISC_logo_NEW-1.svg" alt="ISC"></li>
+          <li><img src="assets/images/clients/Launch-Underwriters-logo-300x130.png" alt="Launch Underwriters"></li>
+          <li><img src="assets/images/clients/nfp-aon.svg" alt="NFP, an Aon company"></li>
+          <li><img src="assets/images/clients/Picture1.jpg" alt="Ascot"></li>
+          <li><img src="assets/images/clients/rsg.svg" alt="Ryan Specialty"></li>
+        </ul>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">Who We Are</span>
-                <h2 class="section-title">Insurance Technology Specialists</h2>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p class="lead">
-                        42 Consulting LLC is a technology consulting firm helping insurance organizations move faster and operate smarter. We specialize in the design, integration, and optimization of systems for Managing General Agents (MGAs), carriers, and brokers across Property & Casualty, Excess & Surplus, and Accident & Health lines.
-                    </p>
-                    <p>
-                        <strong>Our mission is simple:</strong> design practical solutions for complex problems, and implement them quickly. We eliminate friction so your operations, underwriting, and reporting teams can focus on growth—not system workarounds.
-                    </p>
-                </div>
-                <div class="about-stats">
-                    <div class="stat-card">
-                        <div class="stat-number">100%</div>
-                        <div class="stat-label">Insurance-Focused</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">Full</div>
-                        <div class="stat-label">Lifecycle Coverage</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">Trusted</div>
-                        <div class="stat-label">By Leading MGAs</div>
-                    </div>
-                </div>
-            </div>
+    <section class="band work" id="services" aria-labelledby="services-h">
+      <div class="wrap">
+        <div class="intro">
+          <h2 id="services-h">We build the systems. Poh works in them.</h2>
+          <p class="lead">Each step from submission to reporting, with what our consultants build and what Poh takes on. Take one, the other, or both.</p>
         </div>
+        <table>
+          <thead>
+            <tr>
+              <td></td>
+              <th scope="col">42 Consulting builds</th>
+              <th scope="col"><span class="who"><svg viewBox="56 30 226 214" aria-hidden="true"><path fill="#dc961c" stroke="#dc961c" stroke-width="34" stroke-linejoin="round" d="M240 58l18 14-2 112-20 8z"/><path fill="#0f172a" stroke="#0f172a" stroke-width="34" stroke-linejoin="round" d="M80 84l160-26-4 132-114 16z"/><path stroke="#5fbc63" stroke-width="14" stroke-linecap="round" d="M120 188l76-6"/><circle cx="219" cy="177" r="15" fill="#449de2"/></svg>Poh does</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Submission intake</th>
+              <td data-who="We build">Custom broker portals, email filing, submission tracking and document routing.</td>
+              <td data-who="Poh does">Works new mail as it lands. Poh reads each attachment, files it to the right submission in IMS and drafts the reply for you to send.<br><a href="https://askpoh.com/email">Email in Poh</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Rating and quoting</th>
+              <td data-who="We build">Rating engines and pricing models across products and states, with less manual entry.</td>
+              <td data-who="Poh does">Gives brokers a portal under your brand. They submit, quote on your rater and bind within the authority you set.<br><a href="https://askpoh.com/broker-portal">Broker portal</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Policy admin</th>
+              <td data-who="We build">Vertafore IMS integrations, APIs and middleware, plus policy and endorsement automation.</td>
+              <td data-who="Poh does">Puts the whole policy file on the web: rate, bind, issue, endorse, cancel and reinstate, each on the person's own IMS login.<br><a href="https://askpoh.com/workbench">Underwriter workbench</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Accounting and claims</th>
+              <td data-who="We build">Policy-to-accounting and claims connections, reconciliation, bordereaux, payables and loss reporting.</td>
+              <td data-who="Poh does">Publishes APIs over your connected systems, so your other software can use the same data. Every call is recorded.<br><a href="https://askpoh.com/company-apis">Company APIs</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Reporting</th>
+              <td data-who="We build">Data warehouses and dashboards for underwriting, claims and finance.</td>
+              <td data-who="Poh does">Answers questions about your book in plain English and shows the query behind every number.<br><a href="https://askpoh.com/data">Data in Poh</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Repeat work</th>
+              <td data-who="We build">Process mapping, scripting, data validation and form automation.</td>
+              <td data-who="Poh does">Runs when mail arrives or at a set time, and records every run.<br><a href="https://askpoh.com/automations">Automations</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
-    <!-- What We Deliver Section -->
-    <section class="deliverables">
-        <div class="container">
-            <div class="section-header center">
-                <span class="section-label">What We Deliver</span>
-                <h2 class="section-title">Results That Matter</h2>
-            </div>
-            <div class="deliverables-grid">
-                <div class="deliverable-card">
-                    <div class="deliverable-icon">🔄</div>
-                    <h3>Seamless Technology</h3>
-                    <p>Integrated systems across the MGA, carrier, and broker ecosystem</p>
-                </div>
-                <div class="deliverable-card">
-                    <div class="deliverable-icon">⚡</div>
-                    <h3>Faster Cycles</h3>
-                    <p>Faster quoting, binding, and reporting cycles that reduce turnaround time</p>
-                </div>
-                <div class="deliverable-card">
-                    <div class="deliverable-icon">✓</div>
-                    <h3>Reduced Errors</h3>
-                    <p>Automation that reduces keystrokes and errors throughout your workflows</p>
-                </div>
-                <div class="deliverable-card">
-                    <div class="deliverable-icon">📊</div>
-                    <h3>Centralized Data</h3>
-                    <p>Centralized, accurate data for analytics and decision-making</p>
-                </div>
-                <div class="deliverable-card">
-                    <div class="deliverable-icon">🎯</div>
-                    <h3>Vertafore IMS Expertise</h3>
-                    <p>Trusted support from a consulting partner who knows Vertafore IMS inside out</p>
-                </div>
-            </div>
+    <section class="band about" id="about" aria-labelledby="about-h">
+      <div class="wrap">
+        <h2 id="about-h">We don't sell you a new policy system. We make the one you have work better.</h2>
+        <div class="facts">
+          <div>
+            <h3>Insurance only</h3>
+            <p>We work with MGAs, carriers and brokers in property and casualty, excess and surplus, and accident and health.</p>
+          </div>
+          <div>
+            <h3>Migrations and book rolls</h3>
+            <p>Data conversions, mergers and platform moves, with validation and reconciliation built in.</p>
+          </div>
+          <div>
+            <h3>Support after go-live</h3>
+            <p>We keep integrations running: API upkeep, version changes and troubleshooting.</p>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Services Section -->
-    <section class="services" id="services">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">Our Services</span>
-                <h2 class="section-title">Comprehensive Insurance Technology Solutions</h2>
-            </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-number">01</div>
-                    <h3 class="service-title">Broker Portals & Submission Intake</h3>
-                    <p class="service-description">
-                        Full build-out of custom broker portals for submissions, document management, and compliance automation.
-                    </p>
-                    <ul class="service-features">
-                        <li>Custom broker portals</li>
-                        <li>Integrated email filing</li>
-                        <li>Submission tracking</li>
-                        <li>Document routing for audit readiness</li>
-                    </ul>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-number">02</div>
-                    <h3 class="service-title">Rating Engines & Pricing Models</h3>
-                    <p class="service-description">
-                        Development of advanced rating logic and models across multiple products and jurisdictions.
-                    </p>
-                    <ul class="service-features">
-                        <li>Advanced rating logic</li>
-                        <li>Multi-product & multi-jurisdiction models</li>
-                        <li>Automated rating workflows</li>
-                        <li>Reduced manual entry and improved accuracy</li>
-                    </ul>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-number">03</div>
-                    <h3 class="service-title">Policy Admin System Integrations</h3>
-                    <p class="service-description">
-                        Deep experience with integrations into policy admin systems—especially <strong>Vertafore MGA Systems (IMS)</strong>. We don't build core policy admin platforms; we make the ones you already use work better.
-                    </p>
-                    <ul class="service-features">
-                        <li>Vertafore IMS integrations</li>
-                        <li>Data synchronization & API development</li>
-                        <li>Middleware solutions</li>
-                        <li>Policy & endorsement automation</li>
-                    </ul>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-number">04</div>
-                    <h3 class="service-title">Accounting & Claims Integrations</h3>
-                    <p class="service-description">
-                        Streamlined hand-offs between policy, accounting, and claims systems.
-                    </p>
-                    <ul class="service-features">
-                        <li>Policy-to-accounting system integration</li>
-                        <li>Claims system connectivity</li>
-                        <li>Reconciliation and automation</li>
-                        <li>Bordereaux, payables, and loss reporting</li>
-                    </ul>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-number">05</div>
-                    <h3 class="service-title">Automation & Workflow Optimization</h3>
-                    <p class="service-description">
-                        End-to-end process mapping and automation to remove manual bottlenecks.
-                    </p>
-                    <ul class="service-features">
-                        <li>Process mapping and automation</li>
-                        <li>Custom scripting and data validation</li>
-                        <li>Form automation</li>
-                        <li>Improved turnaround and compliance</li>
-                    </ul>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-number">06</div>
-                    <h3 class="service-title">Data & Reporting</h3>
-                    <p class="service-description">
-                        Consolidated data warehousing and dashboard reporting for underwriting, claims, and financial metrics.
-                    </p>
-                    <ul class="service-features">
-                        <li>Data warehousing</li>
-                        <li>Dashboard reporting</li>
-                        <li>Underwriting, claims, and financial metrics</li>
-                        <li>Performance, growth, and profitability insights</li>
-                    </ul>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-number">07</div>
-                    <h3 class="service-title">System Migrations & Book Rolls</h3>
-                    <p class="service-description">
-                        Managed data conversions, mergers, and platform transitions with validation and reconciliation controls.
-                    </p>
-                    <ul class="service-features">
-                        <li>Data conversions and mergers</li>
-                        <li>Platform transitions</li>
-                        <li>Validation and reconciliation controls</li>
-                        <li>Risk minimization</li>
-                    </ul>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-number">08</div>
-                    <h3 class="service-title">Ongoing Support & Maintenance</h3>
-                    <p class="service-description">
-                        Continuous management of integrations, API upkeep, version control, and troubleshooting. Full lifecycle support so your environment remains fast, secure, and reliable.
-                    </p>
-                    <ul class="service-features">
-                        <li>Integration management</li>
-                        <li>API upkeep and version control</li>
-                        <li>Troubleshooting and optimization</li>
-                        <li>Fast, secure, and reliable environment</li>
-                    </ul>
-                </div>
-            </div>
+    <section class="band poh" id="poh" aria-labelledby="poh-h">
+      <div class="wrap">
+        <div>
+          <svg viewBox="30 20 290 250" width="150" height="129" aria-hidden="true">
+            <ellipse cx="180" cy="246" rx="82" ry="7" fill="#0f172a" opacity=".1"/>
+            <path stroke="#1e293b" stroke-width="22" stroke-linecap="round" d="M92 160l-22 26M262 136l28-26"/>
+            <rect x="124" y="210" width="50" height="30" rx="15" fill="#1a2438"/><rect x="190" y="208" width="50" height="32" rx="15" fill="#1a2438"/>
+            <path fill="#dc961c" stroke="#dc961c" stroke-width="34" stroke-linejoin="round" d="M240 58l18 14-2 112-20 8z"/>
+            <path fill="#f7d83c" stroke="#f7d83c" stroke-width="34" stroke-linejoin="round" d="M80 84l160-26-4 132-114 16z"/>
+            <ellipse cx="130" cy="100" rx="62" ry="30" fill="#fff" opacity=".25" transform="rotate(-9 130 100)"/>
+            <path stroke="#3d9a46" stroke-width="10" stroke-linecap="round" d="M122 187.5l72-5"/><path stroke="#5fbc63" stroke-width="7" stroke-linecap="round" d="M122.5 186.6l71-5"/>
+            <g class="eye"><circle cx="217" cy="177" r="11.5" fill="#2a78be"/><circle cx="217" cy="176.4" r="10.5" fill="#449de2"/><circle cx="213.6" cy="173" r="2.8" fill="#fff" opacity=".85"/></g>
+          </svg>
+          <h2 id="poh-h">Hand Poh the desk.</h2>
+          <p class="lead">Poh clears, sets up, rates, files and reports in your own IMS, the way your team does today. Your people make the calls and approve what matters.</p>
+          <div class="actions"><a class="btn blue" href="https://askpoh.com/">See Poh at askpoh.com</a></div>
+          <p class="more">Walk through a day with Poh for <a href="https://askpoh.com/underwriters">underwriters</a>, <a href="https://askpoh.com/leadership">leadership</a> or <a href="https://askpoh.com/it">IT and compliance</a>.</p>
         </div>
+        <figure class="demo">
+          <div class="app">
+            <div class="bar"><svg viewBox="56 30 226 214" aria-hidden="true"><path fill="#dc961c" stroke="#dc961c" stroke-width="34" stroke-linejoin="round" d="M240 58l18 14-2 112-20 8z"/><path fill="#f7d83c" stroke="#f7d83c" stroke-width="34" stroke-linejoin="round" d="M80 84l160-26-4 132-114 16z"/><path stroke="#5fbc63" stroke-width="14" stroke-linecap="round" d="M120 188l76-6"/><circle cx="219" cy="177" r="15" fill="#449de2"/></svg>Meridian Coffee work-up</div>
+            <div class="chat">
+              <p class="ask">Work up the Meridian Coffee submission that came in from Brightline this morning.</p>
+              <p class="step">Read 3 attachments: <b>ACORD 125, loss runs, SOV, 41 pages</b></p>
+              <p class="step">Checked clearance in IMS: <b>no match on name, FEIN or address</b></p>
+              <p class="step">Ran the GL rater: <b>$48,250 indicated</b></p>
+              <div class="card"><b>Approve this change in IMS?</b><br>Create insured and submission for Meridian Coffee Roasters, GL and property, broker Brightline, 3 documents.<br><span>Approve</span><span>Deny</span></div>
+              <p class="step">Created in IMS: <b>submission 280141, 3 documents filed</b></p>
+              <p class="answer">Done. Clearance was clean and the GL rater indicates <b>$48,250</b>. The only gap is 2023 loss runs from the prior carrier. Want me to draft the ask to Ana?</p>
+            </div>
+          </div>
+          <figcaption>An illustration of a Poh conversation, with sample data.</figcaption>
+        </figure>
+      </div>
     </section>
 
-    <!-- Capabilities Highlight -->
-    <section class="capabilities" id="capabilities">
-        <div class="container">
-            <div class="capabilities-content">
-                <div class="capabilities-text">
-                    <span class="section-label">Core Capabilities</span>
-                    <h2>End-to-End Insurance Technology Expertise</h2>
-                    <p>
-                        From the moment a submission enters your system to final reporting and analytics, we handle every technical aspect of your insurance operations. Our team brings deep industry knowledge combined with modern development practices.
-                    </p>
-                    <div class="capabilities-list">
-                        <div class="capability-item">
-                            <div class="capability-icon">🏗️</div>
-                            <div>
-                                <h4>Build</h4>
-                                <p>Custom solutions designed specifically for your business needs</p>
-                            </div>
-                        </div>
-                        <div class="capability-item">
-                            <div class="capability-icon">🔌</div>
-                            <div>
-                                <h4>Integrate</h4>
-                                <p>Seamless connections between all your systems and platforms</p>
-                            </div>
-                        </div>
-                        <div class="capability-item">
-                            <div class="capability-icon">📈</div>
-                            <div>
-                                <h4>Optimize</h4>
-                                <p>Continuous improvement and performance enhancement</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="capabilities-visual">
-                    <div class="capability-badge">
-                        <div class="badge-content">
-                            <div class="badge-title">Insurance Tech</div>
-                            <div class="badge-subtitle">Specialists</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="band contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap">
+        <div>
+          <h2 id="contact-h">Tell us what your team is stuck on.</h2>
+          <p class="lead">A rater nobody wants to touch, an integration that keeps breaking, a book to move. Send a few lines and we'll reply within 1-2 business days.</p>
+          <address>
+            <a href="mailto:contact@42consultingllc.com">contact@42consultingllc.com</a><br>
+            42 Consulting LLC, New Milford, NJ 07646
+          </address>
+          <p>Want to see Poh on your own data? <a href="https://askpoh.com/contact">Ask for a Poh session</a>.</p>
         </div>
+        <form id="contactForm" action="https://42ims.com/api/public/contact" method="POST">
+          <input type="hidden" name="source" value="42consultingllc.com">
+          <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="half"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+          <div class="half"><label for="company">Company (optional)</label><input type="text" id="company" name="company" autocomplete="organization"></div>
+          <div><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+          <div><label for="message">What do you need?</label><textarea id="message" name="message" rows="5" required></textarea></div>
+          <div id="contactCaptcha"></div>
+          <p id="contactCaptchaStatus" class="note" role="status">Loading verification…</p>
+          <noscript><p>Please enable JavaScript to verify and submit this form, or email us directly.</p></noscript>
+          <button type="submit" class="btn" disabled>Send message</button>
+        </form>
+      </div>
     </section>
+  </main>
 
-    <!-- Clients Section -->
-    <section class="clients" id="clients">
-        <div class="container">
-            <div class="section-header center">
-                <span class="section-label">Our Clients</span>
-                <h2 class="section-title">Trusted by Leading Insurance Organizations</h2>
-                <p class="section-description">
-                    We partner with MGAs, carriers, and brokers who demand excellence in their technology solutions.
-                </p>
-            </div>
-            <div class="clients-grid">
-                <div class="client-logo-container">
-                    <img src="assets/images/clients/beyond-risk-logo.png" alt="Beyond Risk" class="client-logo">
-                </div>
-                <div class="client-logo-container">
-                    <img src="assets/images/clients/ISC_logo_NEW-1.svg" alt="ISC" class="client-logo">
-                </div>
-                <div class="client-logo-container">
-                    <img src="assets/images/clients/Launch-Underwriters-logo-300x130.png" alt="Launch Underwriters" class="client-logo">
-                </div>
-                <div class="client-logo-container">
-                    <img src="assets/images/clients/nfp-aon.svg" alt="NFP AON" class="client-logo">
-                </div>
-                <div class="client-logo-container">
-                    <img src="assets/images/clients/Picture1.jpg" alt="Client" class="client-logo">
-                </div>
-                <div class="client-logo-container">
-                    <img src="assets/images/clients/rsg.svg" alt="RSG" class="client-logo">
-                </div>
-            </div>
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <a class="brand" href="#home"><svg viewBox="56 30 226 214" aria-hidden="true"><path fill="#dc961c" stroke="#dc961c" stroke-width="34" stroke-linejoin="round" d="M240 58l18 14-2 112-20 8z"/><path fill="#f7d83c" stroke="#f7d83c" stroke-width="34" stroke-linejoin="round" d="M80 84l160-26-4 132-114 16z"/><path stroke="#5fbc63" stroke-width="14" stroke-linecap="round" d="M120 188l76-6"/><circle cx="219" cy="177" r="15" fill="#449de2"/></svg>42 Consulting</a>
+          <p>Insurance technology for MGAs, carriers and brokers.<br>New Milford, NJ</p>
         </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="contact-content">
-                <div class="contact-info">
-                    <span class="section-label">Get in Touch</span>
-                    <h2>Let's Build Something Great Together</h2>
-                    <p class="contact-description">
-                        Whether you're looking to modernize your tech stack, integrate new systems, or optimize existing workflows, we're here to help. Let's discuss how we can support your insurance technology needs.
-                    </p>
-                    <div class="contact-methods">
-                        <div class="contact-method">
-                            <div class="contact-method-icon">📧</div>
-                            <div>
-                                <h4>Email</h4>
-                                <a href="mailto:contact@42consultingllc.com">contact@42consultingllc.com</a>
-                            </div>
-                        </div>
-                        <div class="contact-method">
-                            <div class="contact-method-icon">📍</div>
-                            <div>
-                                <h4>Address</h4>
-                                <p>42 Consulting LLC<br>
-                                New Milford, NJ 07646</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form-wrapper">
-                    <form class="contact-form" id="contactForm" action="https://42ims.com/api/public/contact" method="POST">
-                        <input type="hidden" name="source" value="42consultingllc.com">
-                        <input type="text" name="_honey" style="display:none">
-
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="company">Company</label>
-                            <input type="text" id="company" name="company">
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="4" required></textarea>
-                        </div>
-                        <div id="contactCaptcha"></div>
-                        <p id="contactCaptchaStatus" class="contact-verification-status" role="status">Loading verification…</p>
-                        <p class="contact-verification-status">Having trouble? Email <a href="mailto:contact@42consultingllc.com">contact@42consultingllc.com</a>.</p>
-                        <noscript><p>Please enable JavaScript to verify and submit this form, or email us directly.</p></noscript>
-                        <button type="submit" class="btn btn-primary btn-full" disabled>Send Message</button>
-                    </form>
-                </div>
-            </div>
+        <div>
+          <h2>42 Consulting</h2>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#clients">Clients</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <div class="footer-logo">42 Consulting LLC</div>
-                    <p>Technology + Consulting for MGAs, Carriers, and Brokers</p>
-                </div>
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h4>Services</h4>
-                        <a href="#services">Broker Portals</a>
-                        <a href="#services">Rating Engines</a>
-                        <a href="#services">Integrations</a>
-                        <a href="#services">Data & Reporting</a>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Company</h4>
-                        <a href="#about">About</a>
-                        <a href="#capabilities">Capabilities</a>
-                        <a href="#clients">Clients</a>
-                        <a href="#contact">Contact</a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>
-                    &copy; 2025 42 Consulting LLC. All rights reserved.
-                    <span style="margin: 0 0.5rem;">|</span>
-                    <a href="privacy.html" style="color: inherit; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='inherit'">Privacy Policy</a>
-                    <span style="margin: 0 0.5rem;">|</span>
-                    <a href="terms.html" style="color: inherit; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='inherit'">Terms of Service</a>
-                </p>
-            </div>
+        <div>
+          <h2>Poh</h2>
+          <ul>
+            <li><a href="https://askpoh.com/">askpoh.com</a></li>
+            <li><a href="https://askpoh.com/ims">Poh on IMS</a></li>
+            <li><a href="https://askpoh.com/security">Security</a></li>
+            <li><a href="https://askpoh.com/app">Sign in</a></li>
+          </ul>
         </div>
-    </footer>
-
-    <script src="script.js?v=f6d7826"></script>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>&copy; 2026 42 Consulting LLC</span>
+        <span>Poh is owned by Deep Thought Technologies Inc. and licensed to 42 Consulting LLC.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js?v=20261229"></script>
 </body>
 </html>
