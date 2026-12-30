@@ -1,112 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thank You | 42 Consulting LLC</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        .thank-you-section {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
-            padding: var(--spacing-md);
-        }
-
-        .thank-you-content {
-            text-align: center;
-            max-width: 600px;
-            background: white;
-            padding: var(--spacing-xl);
-            border-radius: var(--radius-lg);
-            box-shadow: var(--shadow-xl);
-            animation: fadeInUp 0.6s ease-out;
-        }
-
-        .thank-you-icon {
-            font-size: 4rem;
-            margin-bottom: var(--spacing-md);
-            animation: scaleIn 0.5s ease-out 0.3s both;
-        }
-
-        @keyframes scaleIn {
-            from {
-                transform: scale(0);
-            }
-            to {
-                transform: scale(1);
-            }
-        }
-
-        .thank-you-content h1 {
-            font-size: 2.5rem;
-            color: var(--text-primary);
-            margin-bottom: var(--spacing-sm);
-        }
-
-        .thank-you-content p {
-            font-size: 1.125rem;
-            color: var(--text-secondary);
-            line-height: 1.8;
-            margin-bottom: var(--spacing-lg);
-        }
-
-        .thank-you-actions {
-            display: flex;
-            gap: var(--spacing-sm);
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        @media (max-width: 768px) {
-            .thank-you-content {
-                padding: var(--spacing-md);
-            }
-
-            .thank-you-content h1 {
-                font-size: 2rem;
-            }
-
-            .thank-you-actions {
-                flex-direction: column;
-            }
-
-            .btn {
-                width: 100%;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank you | 42 Consulting</title>
+  <meta name="description" content="Your message was sent to 42 Consulting.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=20261229">
+  <meta name="robots" content="noindex">
 </head>
 <body>
-    <section class="thank-you-section">
-        <div class="thank-you-content">
-            <div class="thank-you-icon">✓</div>
-            <h1>Thank You!</h1>
-            <p>
-                Your message has been successfully sent. We appreciate you reaching out to 42 Consulting LLC.
-            </p>
-            <p>
-                Our team will review your inquiry and get back to you within 1-2 business days.
-            </p>
-            <p id="reference" style="display:none;font-size:0.875rem"></p>
-            <div class="thank-you-actions">
-                <a href="index.html" class="btn btn-primary">Back to Home</a>
-                <a href="index.html#services" class="btn btn-secondary">Explore Services</a>
-            </div>
-        </div>
-    </section>
-    <script>
-        const requestId = new URLSearchParams(window.location.search).get('requestId');
-        if (requestId) {
-            const reference = document.getElementById('reference');
-            reference.textContent = `Confirmation: ${requestId}`;
-            reference.style.display = 'block';
-        }
-    </script>
+  <div class="screen thanks">
+    <header class="top wrap">
+      <a class="brand" href="index.html"><svg viewBox="56 30 226 214" aria-hidden="true"><path fill="#dc961c" stroke="#dc961c" stroke-width="34" stroke-linejoin="round" d="M240 58l18 14-2 112-20 8z"/><path fill="#0f172a" stroke="#0f172a" stroke-width="34" stroke-linejoin="round" d="M80 84l160-26-4 132-114 16z"/><path stroke="#5fbc63" stroke-width="14" stroke-linecap="round" d="M120 188l76-6"/><circle cx="219" cy="177" r="15" fill="#449de2"/></svg>42 Consulting</a>
+      <nav aria-label="Main">
+        <a class="wide" href="index.html#services">Services</a>
+        <a class="wide" href="index.html#clients">Clients</a>
+        <a class="wide" href="index.html#about">About</a>
+        <a class="btn" href="index.html#contact">Contact us</a>
+      </nav>
+    </header>
+    <main class="wrap">
+      <h1>Got it. Thank you.</h1>
+      <p class="lead">Your message was sent. We'll reply within 1-2 business days.</p>
+      <p id="reference" hidden></p>
+      <div class="actions">
+        <a class="btn" href="index.html">Back to home</a>
+      </div>
+      <svg class="face" viewBox="115 163 115 30" aria-hidden="true">
+          <path stroke="#3d9a46" stroke-width="10" stroke-linecap="round" d="M122 187.5l72-5"/>
+          <path stroke="#5fbc63" stroke-width="7" stroke-linecap="round" d="M122.5 186.6l71-5"/>
+          <g class="eye"><circle cx="217" cy="177" r="11.5" fill="#2a78be"/><circle cx="217" cy="176.4" r="10.5" fill="#449de2"/><circle cx="213.6" cy="173" r="2.8" fill="#fff" opacity=".9"/></g>
+        </svg>
+    </main>
+  </div>
+  <script>
+    const requestId = new URLSearchParams(window.location.search).get('requestId');
+    if (requestId) {
+      const reference = document.getElementById('reference');
+      reference.textContent = `Confirmation: ${requestId}`;
+      reference.hidden = false;
+    }
+  </script>
 </body>
 </html>
